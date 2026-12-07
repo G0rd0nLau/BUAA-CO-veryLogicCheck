@@ -4,7 +4,7 @@
 
 **轻量、离线、免联网的 Windows Verilog 语法检查器**
 
-面向北航《计算机组成原理》上机（P3–P7，尤其是 P5/P6 的 Verilog CPU），
+面向北航《计算机组成原理》上机（P3–P7，尤其是 P5/P6 的 Verilog CPU）进行设计，
 把 `iverilog` 的编译错误整理成「文件 + 行号 + 中文修复提示」。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -17,15 +17,13 @@
 
 ## 为什么选择它
 
-| | veryLogicCheck | 网页版本地评测器 |
+| | veryLogicCheck | 评测端评测器 |
 |---|---|---|
-| 离线可用 | ✅ 完全离线，不联网 | ❌ 需要 Node.js + 服务端 |
-| 安装体积 | ~16 MB 单个安装包 | 数百 MB 测试数据 |
-| 依赖 | 零依赖（自带 Python / iverilog） | 需自行配置运行环境 |
-| 启动速度 | 双击即用，单文件检查 < 1 s | 需先启动服务 |
+| 离线可用 | ✅ 完全离线，不联网 | ❌ 需要连接服务端 |
+| 安装体积 | ~16 MB 单个安装包，可与设计文档一同上传到10空间 | 数百测试数据 |
+| 依赖 | 零依赖（自带 Python / iverilog） | 配置运行环境 |
+| 速度 | 双击即用，单文件检查 < 1 s | 土豆测评机排队 |
 | 定位 | **上机前快速查语法** | 完整逐点评测 |
-
-> 它只解决一件事：**上机前把语法错误清零**。不做功能评测，不跑仿真。
 
 ## 特点
 
@@ -34,7 +32,6 @@
 - **中文诊断**：把英文报错整理成「文件:行号 + 说明 + 修复建议 + 源码行」。
 - **双形态**：安装包 / 便携版 exe 免装 Python；源码版适合二次开发和批量脚本。
 - **多文件工程**：自动识别顶层模块，支持 `` `include ``、宏定义、Verilog-2005 / SystemVerilog-2012。
-- **统一图标**：exe、安装包、窗口、快捷方式图标均来自 [`assets/icon.png`](assets/icon.png)。
 
 ## 下载安装
 
@@ -175,11 +172,6 @@ pyinstaller --noconfirm --clean verylogiccheck.spec   # 重新打包便携版
 ```
 
 依赖：Python 标准库（运行时）；打包需要 [PyInstaller](https://pyinstaller.org)、[Inno Setup 6](https://jrsoftware.org/iscinfo.php)、[Pillow](https://python-pillow.org)（仅生成 ico）。
-
-## 致谢
-
-- 灵感来自 [cqy20070511/BUAA-CO_P3-P7-local_judge](https://github.com/cqy20070511/BUAA-CO_P3-P7-local_judge) 的本地评测思路。
-- [Icarus Verilog](https://github.com/steveicarus/iverilog) — 编译核心。
 
 本项目与北京航空航天大学、课程组及原评测器作者无隶属关系。
 
