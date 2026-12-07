@@ -2,7 +2,7 @@
 
 # veryLogicCheck
 
-![](assets/icon.png)
+<img src="assets/icon.png" alt="icon" width="32" height="32">
 
 **轻量、离线、免联网的 Windows Verilog 语法检查器**
 
