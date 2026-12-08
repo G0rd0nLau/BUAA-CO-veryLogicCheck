@@ -7,7 +7,7 @@
 **轻量、离线、免联网的 Windows Verilog 语法检查器**
 
 面向北航《计算机组成原理》上机（P3–P7，尤其是 P5/P6 的 Verilog CPU）进行设计，
-把 `iverilog` 的编译错误整理成「文件 + 行号 + 中文修复提示」。
+把 `iverilog` 的编译错误整理成「文件 + 行号 + 中文修复提示」，实测新北地下机房可用。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-lightgrey.svg)](#)
