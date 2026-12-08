@@ -177,6 +177,11 @@ pyinstaller --noconfirm --clean verylogiccheck.spec   # 重新打包便携版
 
 本项目与北京航空航天大学、课程组及原评测器作者无隶属关系。
 
+## 致谢
+
+- 灵感来自 [cqy20070511/BUAA-CO_P3-P7-local_judge](https://github.com/cqy20070511/BUAA-CO_P3-P7-local_judge) 的本地评测思路。
+- [Icarus Verilog](https://github.com/steveicarus/iverilog) — 编译核心。
+
 ## 许可证
 
 - 本项目原创代码与文档：[MIT](LICENSE)
